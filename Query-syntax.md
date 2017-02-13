@@ -1,7 +1,10 @@
 ## Query structure
 
 ```sql
-select <selectors> where <conditions> order by <selector asc|desc> limit <offset>,<limit>
+select <projection selectors> 
+where <conditions> 
+order by <order selectors asc|desc> 
+limit <offset>,<limit>
 ```
 
 **Example:**
