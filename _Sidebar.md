@@ -1,7 +1,8 @@
 ## Content
 
-* Query
+* **Query**
 * ... [[DataTypes]]
 * ... [[Operators]]
 * ... [[Query Syntax]]
-* Query DSL
+* **QueryDSL Module**
+* ... [[Usage|QueryDSL]]
