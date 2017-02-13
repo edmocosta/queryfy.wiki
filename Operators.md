@@ -1,6 +1,6 @@
-**EQUALS**: = or ==
+**Equals**: = or ==
 
-The "EQUALS" operator is used to search records where the value of the specified selector exactly matches the specified value.
+The "Equals" operator is used to search records where the value of the specified selector exactly matches the specified value.
 
 Example:
 ```
@@ -10,9 +10,9 @@ age = 18
 age == 18
 ```
 
-**NOT EQUALS**: != or <>
+**Not Equals**: != or <>
 
-The "NOT EQUALS" operator is used to search records where the value of the specified selector is different of the specified value.
+The "Not Equals" operator is used to search records where the value of the specified selector is different of the specified value.
 
 Example:
 ```
@@ -22,54 +22,54 @@ age != 18
 age <> 18
 ```
 
-**GREATER**: >
+**Greater**: >
 
-The GREATER operator is used to search records where the value of the specified selector is greater than the specified value.
+The "Greater" operator is used to search records where the value of the specified selector is greater than the specified value.
 
 Example:
 ```
 age > 18
 ```
 
-**GREATER EQUALS**: >=
+**Greater Equals**: >=
 
-The "GREATER EQUALS" operator is used to search records where the value of the specified selector is greater or equals than the specified value.
+The "Greater Equals" operator is used to search records where the value of the specified selector is greater or equals than the specified value.
 
 Example:
 ```
 age >= 18
 ```
 
-**LESS**: <
+**Less**: <
 
-The "LESS" operator is used to search records where the value of the specified selector is less than the specified value.
+The "Less" operator is used to search records where the value of the specified selector is less than the specified value.
 
 Example:
 ```
 age < 18
 ```
 
-**LESS EQUALS**: <=
+**Less Equals**: <=
 
-The "LESS EQUALS" operator is used to search records where the value of the specified selector is less or equals than the specified value.
+The "Less Equals" operator is used to search records where the value of the specified selector is less or equals than the specified value.
 
 Example:
 ```
 age <= 18
 ```
 
-**IN**:
+**In**:
 
-The "IN" operator is used to search for records where the value of the specified selector is one of multiple specified values. The values are specified as a comma-delimited list, surrounded by parentheses.
+The "In" operator is used to search for records where the value of the specified selector is one of multiple specified values. The values are specified as a comma-delimited list, surrounded by parentheses.
 
 Example:
 ```
 age in (15, 21, 40) 
 ```
 
-**NOT IN**: not in or !in
+**Not In**: not in or !in
 
-The "NOT IN" operator is used to search for records where the value of the specified selector is not one of multiple specified values. The values are specified as a comma-delimited list, surrounded by parentheses.
+The "Not In" operator is used to search for records where the value of the specified selector is not one of multiple specified values. The values are specified as a comma-delimited list, surrounded by parentheses.
 
 Example:
 ```
@@ -79,22 +79,22 @@ age not in (15, 21, 40)
 age !in (15, 21, 40) 
 ```
 
-**LIKE**:
+**Like**:
 
-The "LIKE" operator is used to search for records where the value of the specified selector matches the specified value. 
+The "Like" operator is used to search for records where the value of the specified selector matches the specified value. 
 
 Example:
 ```
 name like "John Doe"
 ```
-You can use the wildcard "%" to create a "starts with" confition
+You can use the wildcard "%" to create a "starts with" condition
 ```
 name like "John%"
 ```
 
-**NOT LIKE**: not like or !like
+**Not Like**: not like or !like
 
-The "NOT LIKE" operator is used to search for records where the value of the specified selector not matches the specified value. 
+The "Not Like" operator is used to search for records where the value of the specified selector not matches the specified value. 
 
 Example:
 ```
@@ -104,18 +104,18 @@ name not like "John Doe"
 name !like "John Doe"
 ```
 
-**IS EMPTY**:
+**Is Empty**:
 
-The "IS EMPTY" operator is used to search for records where the value of the specified selector is an empty string. 
+The "Is Empty" operator is used to search for records where the value of the specified selector is an empty string. 
 
 Example:
 ```
 name is empty
 ```
 
-**IS NOT EMPTY**: is empty or !empty
+**Is Not Empty**: is empty or !empty
 
-The "IS EMPTY" operator is used to search for records where the value of the specified selector is an empty string.
+The "Is Not Empty" operator is used to search for records where the value of the specified selector is an empty string.
 
 Example:
 ```
@@ -125,36 +125,36 @@ name is not empty
 name !empty
 ```
 
-**IS TRUE**:
+**Is True**:
 
-The "IS TRUE" operator is used to search for records where the value of the specified selector is a boolean true value.
+The "Is True" operator is used to search for records where the value of the specified selector is a boolean true value.
 
 Example:
 ```
 validated is true
 ```
 
-**IS FALSE**:
+**Is False**:
 
-The "IS FALSE" operator is used to search for records where the value of the specified selector is a boolean false value.
+The "Is False" operator is used to search for records where the value of the specified selector is a boolean false value.
 
 Example:
 ```
 validated is false
 ```
 
-**IS NULL**:
+**Is Null**:
 
-The "IS NULL" operator is used to search for records where the value of the specified selector is null.
+The "Is Null" operator is used to search for records where the value of the specified selector is null.
 
 Example:
 ```
 name is null
 ```
 
-**IS NOT NULL**: is not null or !null
+**Is Not Null**: is not null or !null
 
-The "IS NOT NULL" operator is used to search for records where the value of the specified selector is not null.
+The "Is Not Null" operator is used to search for records where the value of the specified selector is not null.
 
 Example:
 ```
