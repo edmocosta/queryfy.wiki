@@ -12,12 +12,12 @@ Strings must be delimited by double or single quote.
 ###Numbers
 
 ```sql
-id = 999999999 #results in a Long object
-id = 99999999999999999999999999999999 #results in a Double object
+id = 999999999 #result in a Long object
+id = 99999999999999999999999999999999 #result in a Double object
 ```
 Decimal values are parsed to BigDecimal objects
 ```sql
-price < 18968.36 #results in a BigDecimal object
+price < 18968.36 #result in a BigDecimal object
 ```
 You can use number qualifiers to define the type of the object
 ```sql
