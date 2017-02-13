@@ -6,7 +6,7 @@ Strings must be delimited by double or single quote.
 ```sql
 "value"
 'value'
-'John\'s'
+'John\'s' #escaped quote
 ```
 
 ###Numbers
