@@ -152,7 +152,7 @@ Example:
 name is null
 ```
 
-**IS NOT NULL**: !null
+**IS NOT NULL**: is null or !null
 
 The "IS NOT NULL" operator is used to search for records where the value of the specified selector is not null.
 
