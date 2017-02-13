@@ -51,5 +51,13 @@ LocalTime:
 time = 18:10:10.056+01:00
 ```
 
+###Enum
 
+```sql
+type = 'NAME' #by name value
+```
+
+```sql
+type = 0 #by ordinal value
+```
 
