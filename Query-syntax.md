@@ -1,7 +1,7 @@
 ## Query structure
 
 ```sql
-select <selectors> where <conditions> order by <selectors asc|desc> limit <offset>,<limit>
+select <selectors> where <conditions> order by <selector asc|desc> limit <offset>,<limit>
 ```
 
 **Example:**
