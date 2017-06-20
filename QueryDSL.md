@@ -19,6 +19,6 @@ QueryDslContext context = QueryDslContext.from(QTeste.teste)
 JPAQuery jpaQuery = parser.parse(query, context);
 
 //List only projected fields
-List<Test> list = jpaQuery .list(context.getProjectionOrDefault());
+List<Test> list = jpaQuery.list(context.getProjectionOrDefault());
 
 ```
