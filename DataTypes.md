@@ -1,5 +1,5 @@
 
-###String
+### String
 
 Strings must be delimited by double or single quote. 
 
@@ -9,7 +9,7 @@ Strings must be delimited by double or single quote.
 'John\'s' #escaped quote
 ```
 
-###Numbers
+### Numbers
 
 ```sql
 id = 999999999 #result in a Long object
@@ -27,7 +27,7 @@ price < 10F #for (F)loat
 price < 10D #for (D)ouble
 ```
 
-###Temporal
+### Temporal
 
 LocalDate:
 
@@ -51,7 +51,7 @@ LocalTime:
 time = 18:10:10.056+01:00
 ```
 
-###Enum
+### Enum
 
 ```sql
 type = 'NAME' #by name value
