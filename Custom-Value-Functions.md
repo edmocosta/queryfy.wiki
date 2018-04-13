@@ -1,5 +1,3 @@
-## Custom Value Functions
-
 Custom value functions are similar to variables, they are defined on query syntax and resolved during the AST building time. You can register your own invoker class which is responsible for resolve the value invoking the function itself or use the default implementation available on DefaultCustomFunctionInvoker class.
 
 ### Own Invoker
