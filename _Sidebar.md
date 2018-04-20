@@ -4,6 +4,6 @@
 * ... [[DataTypes]]
 * ... [[Operators]]
 * ... [[Query Syntax]]
-* ... [[Custom Value Functions]]
+* ... [[Custom Functions]]
 * **QueryDSL Module**
 * ... [[Usage|QueryDSL]]
